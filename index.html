@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fafafa;
+            --text-color: #1a1a1a;
+            --accent-color: #333;
+        }
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            scroll-behavior: smooth;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .project-card {
+            transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .image-container {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16 / 9;
+            background: #eee;
+        }
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: scale 0.6s ease;
+        }
+        .project-card:hover .image-container img {
+            scale: 1.05;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 mix-blend-difference text-white px-8 py-6 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tighter serif">DESIGNER.</div>
+        <div class="space-x-8 text-sm uppercase tracking-widest hidden md:flex">
+            <a href="#work" class="hover:opacity-50">Work</a>
+            <a href="#about" class="hover:opacity-50">About</a>
+            <a href="#contact" class="hover:opacity-50">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="h-screen flex flex-col justify-center items-center px-6 text-center">
+        <h2 class="text-sm uppercase tracking-[0.3em] mb-4 opacity-60">Portfolio Collection</h2>
+        <h1 class="text-5xl md:text-8xl serif italic mb-8">Minimalism & Life</h1>
+        <p class="max-w-xl text-sm leading-relaxed opacity-80">
+            呼吸、静寂、対話。日常の中に潜む本質的な価値を、<br>
+            デジタルのキャンバスに描き出すデザインプロジェクト。
+        </p>
+        <div class="mt-12 animate-bounce">
+            <a href="#work" class="text-xs uppercase tracking-widest">Scroll Down ↓</a>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="px-6 py-24 max-w-7xl mx-auto">
+        <h3 class="text-3xl serif mb-16 border-b border-black/10 pb-4 italic">Selected Projects</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
+            
+            <!-- Project 1: KOKYU -->
+            <div class="project-card reveal">
+                <div class="image-container rounded-sm shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=2070&auto=format&fit=crop" alt="KOKYU" onerror="this.src='https://via.placeholder.com/800x450?text=KOKYU'">
+                </div>
+                <div class="mt-6">
+                    <h4 class="text-xl font-bold mb-2">KOKYU</h4>
+                    <p class="text-sm opacity-60 mb-4 italic">"呼吸"を感じる暮らしの提案</p>
+                    <a href="https://kokyu-life.studio.site" target="_blank" class="text-xs border-b border-black pb-1 hover:opacity-50 transition-opacity">VIEW SITE</a>
+                </div>
+            </div>
+
+            <!-- Project 2: Spotlight Retreat -->
+            <div class="project-card reveal">
+                <div class="image-container rounded-sm shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2070&auto=format&fit=crop" alt="Spotlight Retreat" onerror="this.src='https://via.placeholder.com/800x450?text=Spotlight+Retreat'">
+                </div>
+                <div class="mt-6">
+                    <h4 class="text-xl font-bold mb-2">Spotlight Retreat</h4>
+                    <p class="text-sm opacity-60 mb-4 italic">心に光を当てるリトリート体験</p>
+                    <a href="https://spotlight-retreat.studio.site" target="_blank" class="text-xs border-b border-black pb-1 hover:opacity-50 transition-opacity">VIEW SITE</a>
+                </div>
+            </div>
+
+            <!-- Project 3: CSS 2025 -->
+            <div class="project-card reveal">
+                <div class="image-container rounded-sm shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop" alt="CSS 2025" onerror="this.src='https://via.placeholder.com/800x450?text=CSS+2025'">
+                </div>
+                <div class="mt-6">
+                    <h4 class="text-xl font-bold mb-2">Communication Strategy Session 2025</h4>
+                    <p class="text-sm opacity-60 mb-4 italic">次世代のコミュニケーション戦略</p>
+                    <a href="https://css002025.studio.site" target="_blank" class="text-xs border-b border-black pb-1 hover:opacity-50 transition-opacity">VIEW SITE</a>
+                </div>
+            </div>
+
+            <!-- Project 4: Turn Over -->
+            <div class="project-card reveal">
+                <div class="image-container rounded-sm shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?q=80&w=2067&auto=format&fit=crop" alt="Turn Over" onerror="this.src='https://via.placeholder.com/800x450?text=Turn+Over'">
+                </div>
+                <div class="mt-6">
+                    <h4 class="text-xl font-bold mb-2">Turn Over</h4>
+                    <p class="text-sm opacity-60 mb-4 italic">視点を変える、価値を覆す</p>
+                    <a href="https://turn-over.studio.site" target="_blank" class="text-xs border-b border-black pb-1 hover:opacity-50 transition-opacity">VIEW SITE</a>
+                </div>
+            </div>
+
+            <!-- Project 5: Communicative without telling -->
+            <div class="project-card reveal">
+                <div class="image-container rounded-sm shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2048&auto=format&fit=crop" alt="Communicative" onerror="this.src='https://via.placeholder.com/800x450?text=伝えなくても伝わる'">
+                </div>
+                <div class="mt-6">
+                    <h4 class="text-xl font-bold mb-2">伝えなくても伝わる。</h4>
+                    <p class="text-sm opacity-60 mb-4 italic">非言語コミュニケーションの探究</p>
+                    <a href="https://communicative-without-telling.studio.site" target="_blank" class="text-xs border-b border-black pb-1 hover:opacity-50 transition-opacity">VIEW SITE</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-black text-white py-32 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-4xl serif italic mb-12">Designer's Philosophy</h3>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <p class="text-lg leading-relaxed opacity-80">
+                    美しさは、余白に宿ると信じています。過剰な装飾を削ぎ落とし、そのブランドやサービスが本来持っている「温度」や「空気感」を最大限に引き出すデザインを追求しています。
+                </p>
+                <div class="text-sm space-y-4 opacity-60 italic border-l border-white/20 pl-6">
+                    <p>Web Design / UI Design</p>
+                    <p>Brand Identity</p>
+                    <p>Art Direction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-20 px-6 text-center">
+        <h3 class="text-2xl serif mb-8 italic">Let's create something together.</h3>
+        <p class="text-sm mb-12 opacity-60">ご相談・お問い合わせは下記まで</p>
+        <div class="flex justify-center space-x-12 mb-16">
+            <a href="#" class="hover:opacity-50">Instagram</a>
+            <a href="#" class="hover:opacity-50">X (Twitter)</a>
+            <a href="#" class="hover:opacity-50">Behance</a>
+        </div>
+        <div class="text-[10px] uppercase tracking-widest opacity-30">
+            &copy; 2025 DESIGNER PORTFOLIO. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <script>
+        // Reveal animation on scroll
+        const reveal = () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', reveal);
+        window.onload = reveal;
+    </script>
+
+</body>
+</html>
